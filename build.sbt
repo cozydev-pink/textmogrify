@@ -21,7 +21,7 @@ ThisBuild / crossScalaVersions := Seq(Scala213, "3.3.8")
 ThisBuild / scalaVersion := Scala213 // the default Scala
 
 val catsV = "2.13.0"
-val catsEffectV = "3.7.1"
+val catsEffectV = "3.7.2"
 val fs2V = "3.14.0"
 val luceneV = "10.5.2"
 val munitCatsEffectV = "2.2.0"
